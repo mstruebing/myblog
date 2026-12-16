@@ -41,6 +41,19 @@ footnoteReturnLinkContents = "↩" # Provides a nicer footnote return link
   type = "contact"
   weight = 3
 
+# Mirrors the theme's default CSP; connectSrc additionally allows the Umami endpoint
+[params.security.csp.directives]
+  defaultSrc = ["'self'", "https:", "'unsafe-inline'", "'unsafe-eval'"]
+  scriptSrc = ["'self'", "https:", "'unsafe-inline'", "'unsafe-eval'"]
+  styleSrc = ["'self'", "https:", "'unsafe-inline'", "'unsafe-eval'"]
+  connectSrc = ["'self'", "wss:", "data:", "https://2elm3u4gflyqinbs2va6ksstsm.omina.run"]
+  workerSrc = ["'self'", "blob:"]
+  fontSrc = ["'self'", "https:", "data:"]
+  imgSrc = ["'self'", "https:", "data:"]
+  mediaSrc = ["'self'", "https:"]
+  frameSrc = ["'self'", "https:"]
+  objectSrc = ["'none'"]
+
 [blackfriday]
   hrefTargetBlank = true # open external links in a new tab
 
