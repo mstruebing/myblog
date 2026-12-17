@@ -5,7 +5,7 @@ COPY . /src
 
 RUN hugo build
 
-FROM nginx:1.21.6-alpine
+FROM nginxinc/nginx-unprivileged:1.31.7-alpine
 
 COPY --from=build /src/public /usr/share/nginx/html
-EXPOSE 80
+EXPOSE 8080
