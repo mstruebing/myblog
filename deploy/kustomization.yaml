@@ -6,4 +6,4 @@ resources:
 - httproute.yaml
 images:
 - name: mstruebing/blog
-  newTag: "1797506059"
+  newTag: "1797969852"
