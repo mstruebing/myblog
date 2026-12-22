@@ -9,6 +9,17 @@ school.
 
 ---
 
+## [omina](https://omina.sh/)
+
+Managed hosting for open source apps: pick an app like Immich, Vaultwarden or
+Uptime Kuma from the catalog, set the few things it needs, and it runs at its own
+address a minute later, updates included. Prepaid, billed by the day, run from Germany.
+This blog and Profile-Peek run on the same cluster.
+
+Technologies: __TypeScript__, __Next.js__, __Kubernetes__, __k3s__, __FluxCD__, __PostgreSQL__
+
+---
+
 ## [Editorconfig-checker](https://github.com/editorconfig-checker)
 
 This is a code quality tool to ensure that your files respect the definitions of

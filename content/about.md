@@ -20,6 +20,7 @@ Some notable parts of my career:
 * I've worked 2.5 years at D2iQ (formerly Mesosphere) on DKP (D2iQ Kubernetes Platform) on the UI part which included a heavy NodeJS backend.
 * I've worked 1.5 years at Bardeen on their no-code automation platform as a full-stack developer.
 * I've created [Profile-Peek](https://profile-peek.com/) which is tool to help find profiles of counter-strike players on different platforms. (Rust, Elm, JavaScript, Browser Extension)
+* Founded [omina](https://omina.sh/) in 2026, managed hosting for open source apps in a click, running on Kubernetes in Germany. This blog runs on it too.
 * Became a maintainer of the [kubernetes-client/javascript](https://github.com/kubernetes-client/javascript/) project in 2023
 * Started many other side-projects which never got released and contributed to a bunch of open source projects.
 
